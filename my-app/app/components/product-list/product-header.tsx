@@ -2,7 +2,7 @@
 import React from "react";
 import NavBar from "../NavBar";
 import logo from "../../images/logo.svg";
-import Cart from "../Cart";
+import Cart from "./Cart";
 import Link from "next/link";
 
 export default function ProductHeader() {
